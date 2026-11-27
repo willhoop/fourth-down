@@ -3,6 +3,26 @@
 All notable changes are recorded here. Format: [Keep a Changelog](https://keepachangelog.com/),
 [Semantic Versioning](https://semver.org/). Newest first. Dates are ISO 8601.
 
+## [1.4.11] — 2026-11-27
+
+### Added
+
+- **Pinned plays in the weekly game.** `CONFIG["quiz_pins"]` names plays that
+  go in that week's five whatever the usual rules say (match: game, team, yards
+  to go, the coach's call; the latest match in the game). The other plays still
+  follow the rules. First pin: the Cowboys going for it on 4th & 1 against the
+  Eagles on Thanksgiving (week 12, lost 39-38). Reason: the owner wants that
+  call in the week 12 game. The play-by-play was not out yet, so the pin waits
+  for the Tuesday rebuild.
+
+### Record
+
+- **Measured.** No figure changed.
+- **Basis.** unchanged
+- **Supersedes.** Nothing.
+- **Owed to the next major.** Technical docs: the `quiz_pins` setting
+  (Reference) and how to pin a play (How-to). Done now in `use-the-app.md`.
+
 ## [1.4.10] — 2026-11-07
 
 ### Added

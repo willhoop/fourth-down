@@ -7,7 +7,7 @@ is a single edit here followed by `py engine/fit_models.py`.
 
 CONFIG = {
     # ---- engine version (must equal the newest CHANGELOG entry) ----
-    "version": "1.4.10",
+    "version": "1.4.11",
 
     # ---- data ----
     # nflverse play-by-play, one parquet per season, from
@@ -113,6 +113,12 @@ CONFIG = {
     # seasons. 2026 is out of sample for the model (fit on `seasons`).
     "grade_seasons": list(range(2014, 2027)),
     "current_season": 2026,
+    # Weekly game: plays to put in that week's five whatever the usual rules
+    # say (engine/weekly.py quiz()). Match: game, team, yards to go, coach's
+    # call; several matches -> the latest in the game. Optional "qtr" narrows it.
+    "quiz_pins": [
+        {"game_id": "2026_12_PHI_DAL", "team": "DAL", "togo": 1, "call": "go"},
+    ],
     # The source misspells one name; display the correct one.
     "coach_aliases": {"Klint Kubliak": "Klint Kubiak"},
     # "Recent" view of the coach grades: only calls from this season on, so a

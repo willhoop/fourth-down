@@ -118,6 +118,8 @@ def test_weekly_game_skips_decided_games_and_limits_bold_calls():
     for wk in load_weekly()["weeks"]:
         bold = 0
         for x in wk["quiz"]:
+            if x.get("pinned"):
+                continue                                 # a pin (CONFIG["quiz_pins"]) skips the rules
             best = max(v for v in x["wp"].values() if v is not None)
             assert lo <= best <= hi, (wk["week"], x["situation"])
             togo = int(x["situation"].split("4th & ")[1].split(" ")[0])
@@ -134,6 +136,26 @@ def test_weekly_game_carries_the_real_score():
             sc = x["situation"].split(" " + chr(183) + " ")[1]
             want = "tied" if a == b else (f"{x['team']} up {a - b}" if a > b else f"{x['team']} down {b - a}")
             assert sc == want, (sc, want)
+
+
+def test_quiz_pin_takes_the_latest_matching_play():
+    """CONFIG["quiz_pins"]: game, team, yards to go and the coach's call pick the
+    play; with two matches the later one (higher play_id) wins; "qtr" narrows it.
+    Rows by hand: 10 and 30 match; 20 is a punt; 40 is the other team."""
+    import ast
+    import pandas as pd
+    src = open(os.path.join(ROOT, "engine", "weekly.py"), encoding="utf-8").read()
+    fn = next(n for n in ast.parse(src).body if isinstance(n, ast.FunctionDef) and n.name == "pinned")
+    g = pd.DataFrame({"game_id": ["G"] * 4, "posteam": ["DAL", "DAL", "DAL", "PHI"],
+                      "ydstogo": [1, 1, 1, 1], "choice": ["go", "punt", "go", "go"],
+                      "qtr": [1, 2, 4, 4], "play_id": [10, 20, 30, 40]}, index=[5, 6, 7, 8])
+    for pin, want in [({"game_id": "G", "team": "DAL", "togo": 1, "call": "go"}, [7]),
+                      ({"game_id": "G", "team": "DAL", "togo": 1, "call": "go", "qtr": 1}, [5]),
+                      ({"game_id": "G", "team": "DAL", "togo": 2, "call": "go"}, []),
+                      ({"game_id": "X", "team": "DAL", "togo": 1, "call": "go"}, [])]:
+        ns = {"CONFIG": {"quiz_pins": [pin]}}
+        exec(compile(ast.Module(body=[fn], type_ignores=[]), "pinned", "exec"), ns)
+        assert ns["pinned"](g) == want, pin
 
 
 def test_every_finished_week_has_five_plays():

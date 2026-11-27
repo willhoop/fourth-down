@@ -138,6 +138,11 @@ how often coaches make the right call in spots like it. Every play is a
 confident call (at least 18 of the 20 resampled models agree), so each play has
 one answer. The code is `quiz()` in `engine/weekly.py`.
 
+To put a play in a week's game, add it to `quiz_pins` in `engine/config.py`:
+the game id, the team, the yards to go and the coach's call. A pinned play
+skips the rules above. If the team made that call more than once, the latest
+one is used. Add `"qtr"` to choose another one.
+
 ## Play 4th & You (live, during a game)
 
 The Duel is a game for your group chat. You call each fourth down before the

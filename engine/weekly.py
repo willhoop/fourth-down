@@ -147,15 +147,21 @@ def quiz(g, shares, model=None):
     """The weekly game's five plays (see QUIZ_* above), in a fixed shuffled order.
     Every play is a confident engine call (>= 90% of replicates), so each has one answer."""
     import numpy as np
+    g = g.copy()
+    g["share"] = [shares.get((*bins(r.ydstogo, r.yardline_100), r.best), 0.5) for r in g.itertuples()]
     sure = np.where(g["choice"] == g["best"], 1 - g["conf_wrong"], g["conf_wrong"])
     forced = (g["qtr"] == 4) & (g["half_seconds_remaining"] <= 120)
     ok = g[(sure >= CONFIG["confident_share"]) & ~forced & (g["margin"] >= QUIZ_MIN_EDGE)].copy()
-    ok["share"] = [shares.get((*bins(r.ydstogo, r.yardline_100), r.best), 0.5) for r in ok.itertuples()]
     ok["interest"] = ok["margin"] * (1 - ok["share"])
     lo, hi = QUIZ_WP_RANGE
     best_wp = ok[["wp_go", "wp_fg", "wp_punt"]].max(axis=1)
     ok = ok[(best_wp >= lo) & (best_wp <= hi)]
-    picked, calls, teams, bold = [], {}, set(), 0
+    picked, calls, teams, bold = pinned(g), {}, set(), 0
+    for i in picked:
+        r = g.loc[i]
+        teams.add((r["game_id"], r["posteam"]))
+        calls[r["best"]] = calls.get(r["best"], 0) + 1
+        bold += r["best"] == "go" and r["yardline_100"] > 50 and r["ydstogo"] >= 4
     for limit, bold_max, same_max, need_neutral in QUIZ_PASSES:
         for i, r in ok[ok["share"] < limit].sort_values("interest", ascending=False).iterrows():
             if len(picked) == 5:
@@ -174,16 +180,34 @@ def quiz(g, shares, model=None):
             bold += is_bold
             teams.add(key)
             calls[r["best"]] = calls.get(r["best"], 0) + 1
-    rows = ok.loc[picked]
+    pins = set(picked[:len(pinned(g))])
+    rows = g.loc[picked]
     rows = rows.assign(k=[(int(b) * 7919) % 997 for b in rows["play_id"]]).sort_values(["k", "game_id"])
     return [{"team": r["posteam"], "opp": r["defteam"], "coach": r["coach"], "situation": team_situation(r),
+             "pinned": i in pins,
              "coach_call": r["choice"], "engine_call": r["best"],
              "wp": {k: (None if r["wp_" + k] != r["wp_" + k] else round(float(r["wp_" + k]), 3))
                     for k in ("go", "fg", "punt")},
              "league_share": round(float(r["share"]), 2),
              "score": [int(r["posteam_score"]), int(r["defteam_score"])] if r.get("posteam_score") == r.get("posteam_score")
                       and r.get("posteam_score") is not None else None,
-             "what_happened": str(r["desc"])[:160]} for _, r in rows.iterrows()]
+             "what_happened": str(r["desc"])[:160]} for i, r in rows.iterrows()]
+
+
+def pinned(g):
+    """Index of this week's plays named in CONFIG["quiz_pins"] (at most one per
+    pin: the latest in the game). They skip the usual quiz rules."""
+    out = []
+    for p in CONFIG.get("quiz_pins", []):
+        m = g[(g["game_id"] == p["game_id"]) & (g["posteam"] == p["team"])
+              & (g["ydstogo"] == p["togo"]) & (g["choice"] == p["call"])]
+        if "qtr" in p:
+            m = m[m["qtr"] == p["qtr"]]
+        if len(m):
+            out.append(m.sort_values("play_id").index[-1])
+        elif (g["game_id"] == p["game_id"]).any():
+            print(f"quiz pin not found: {p}")
+    return out[:5]
 
 
 def games_summary(d, df):

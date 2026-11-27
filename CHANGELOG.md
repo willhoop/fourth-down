@@ -15,6 +15,12 @@ All notable changes are recorded here. Format: [Keep a Changelog](https://keepac
   call in the week 12 game. The play-by-play was not out yet, so the pin waits
   for the Tuesday rebuild.
 
+### Fixed
+
+- **The site stopped updating on 2026-11-25.** GitHub's Pages deploy step
+  (`deploy-pages@v4`) could not find the upload made a second before it. The
+  Pages actions now use current versions (deploy v5, upload v5, configure v6).
+
 ### Record
 
 - **Measured.** No figure changed.

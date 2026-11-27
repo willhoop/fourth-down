@@ -45,9 +45,9 @@ jobs:
           cp -r app/s app/og app/y _site/
           REPO="https://github.com/${GITHUB_REPOSITORY}/blob/main"
           sed -i "s#\.\./assets/icon.png#icon.png#g; s#\.\./docs/#${REPO}/docs/#g; s#\.\./build/#${REPO}/build/#g" _site/index.html
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

@@ -1,8 +1,375 @@
 {
  "version": "1.4.11",
  "season": 2026,
- "updated": "2026-12-10",
+ "updated": "2026-12-16",
  "weeks": [
+  {
+   "week": 14,
+   "decisions": 184,
+   "confident_mistakes": 38,
+   "wp_lost": 0.876,
+   "worst": [
+    {
+     "week": 14,
+     "team": "MIN",
+     "opp": "NE",
+     "coach": "Kevin O'Connell",
+     "situation": "Q4 4:16, up 1, 4th & 2 at own 39",
+     "coach_call": "punt",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.701,
+      "fg": null,
+      "punt": 0.595
+     },
+     "what_happened": "(4:16) 19-B.Thorson punts 58 yards to NE 3, Center-42-A.DePaola, downed by MIN-13-T.Felton.",
+     "cost": 0.105,
+     "confidence": 1.0
+    },
+    {
+     "week": 14,
+     "team": "GB",
+     "opp": "BUF",
+     "coach": "Matt LaFleur",
+     "situation": "Q4 5:36, up 3, 4th & 2 at own 22",
+     "coach_call": "punt",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.638,
+      "fg": null,
+      "punt": 0.575
+     },
+     "what_happened": "(5:36) 19-D.Whelan punts 47 yards to BUF 31, Center-42-M.Orzech, downed by GB-59-T.Hopper.",
+     "cost": 0.064,
+     "confidence": 1.0
+    },
+    {
+     "week": 14,
+     "team": "NE",
+     "opp": "MIN",
+     "coach": "Mike Vrabel",
+     "situation": "Q4 5:52, down 4, 4th & 10 at opp 11",
+     "coach_call": "fg",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.277,
+      "fg": 0.224,
+      "punt": 0.152
+     },
+     "what_happened": "(5:52) 8-A.Borregales 29 yard field goal is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky.",
+     "cost": 0.054,
+     "confidence": 1.0
+    },
+    {
+     "week": 14,
+     "team": "NYJ",
+     "opp": "DEN",
+     "coach": "Aaron Glenn",
+     "situation": "Q4 7:10, up 2, 4th & 2 at own 30",
+     "coach_call": "punt",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.595,
+      "fg": null,
+      "punt": 0.544
+     },
+     "what_happened": "(7:10) 14-A.McNamara punts 51 yards to DEN 19, Center-42-T.Hennessy, fair catch by 19-M.Mims.",
+     "cost": 0.051,
+     "confidence": 1.0
+    },
+    {
+     "week": 14,
+     "team": "GB",
+     "opp": "BUF",
+     "coach": "Matt LaFleur",
+     "situation": "Q1 12:54, tied, 4th & 4 at opp 15",
+     "coach_call": "fg",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.502,
+      "fg": 0.454,
+      "punt": 0.412
+     },
+     "what_happened": "(12:54) 28-T.Smack 33 yard field goal is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",
+     "cost": 0.048,
+     "confidence": 1.0
+    },
+    {
+     "week": 14,
+     "team": "WAS",
+     "opp": "HOU",
+     "coach": "Dan Quinn",
+     "situation": "Q2 5:05, down 7, 4th & 6 at opp 6",
+     "coach_call": "fg",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.277,
+      "fg": 0.232,
+      "punt": 0.218
+     },
+     "what_happened": "(5:05) 19-D.Stevens 24 yard field goal is GOOD, Center-69-T.Ott, Holder-10-T.Way.",
+     "cost": 0.045,
+     "confidence": 1.0
+    },
+    {
+     "week": 14,
+     "team": "NYJ",
+     "opp": "DEN",
+     "coach": "Aaron Glenn",
+     "situation": "Q3 8:52, down 1, 4th & 2 at opp 16",
+     "coach_call": "fg",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.504,
+      "fg": 0.462,
+      "punt": 0.361
+     },
+     "what_happened": "(8:52) 19-J.Sanders 34 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara.",
+     "cost": 0.042,
+     "confidence": 0.9
+    },
+    {
+     "week": 14,
+     "team": "NYJ",
+     "opp": "DEN",
+     "coach": "Aaron Glenn",
+     "situation": "Q4 12:37, up 2, 4th & 1 at own 32",
+     "coach_call": "punt",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.567,
+      "fg": null,
+      "punt": 0.527
+     },
+     "what_happened": "(12:37) 14-A.McNamara punts 40 yards to DEN 28, Center-42-T.Hennessy, fair catch by 19-M.Mims.",
+     "cost": 0.04,
+     "confidence": 0.95
+    },
+    {
+     "week": 14,
+     "team": "NE",
+     "opp": "MIN",
+     "coach": "Mike Vrabel",
+     "situation": "Q1 4:25, tied, 4th & 3 at own 48",
+     "coach_call": "punt",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.381,
+      "fg": 0.304,
+      "punt": 0.342
+     },
+     "what_happened": "(4:25) 19-M.Wishnowsky punts 45 yards to MIN 7, Center-47-J.Ashby, fair catch by 13-T.Felton.",
+     "cost": 0.039,
+     "confidence": 0.9
+    },
+    {
+     "week": 14,
+     "team": "DEN",
+     "opp": "NYJ",
+     "coach": "Sean Payton",
+     "situation": "Q2 4:36, down 2, 4th & 3 at opp 18",
+     "coach_call": "fg",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.63,
+      "fg": 0.592,
+      "punt": 0.538
+     },
+     "what_happened": "(4:36) 3-W.Lutz 36 yard field goal is GOOD, Center-48-M.Fraboni, Holder-16-J.Crawshaw.",
+     "cost": 0.038,
+     "confidence": 1.0
+    }
+   ],
+   "best": [
+    {
+     "week": 14,
+     "team": "CIN",
+     "opp": "KC",
+     "coach": "Zac Taylor",
+     "situation": "Q1 2:24, tied, 4th & 1 at opp 4",
+     "coach_call": "go",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.501,
+      "fg": 0.422,
+      "punt": 0.382
+     },
+     "what_happened": "(2:24) (Shotgun) 9-J.Burrow pass incomplete short middle to 5-T.Higgins (20-N.Williams).",
+     "edge": 0.079,
+     "converted": false
+    },
+    {
+     "week": 14,
+     "team": "LV",
+     "opp": "LAC",
+     "coach": "Klint Kubiak",
+     "situation": "Q2 4:21, down 15, 4th & 2 at opp 28",
+     "coach_call": "go",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.256,
+      "fg": 0.172,
+      "punt": 0.199
+     },
+     "what_happened": "(4:21) (Shotgun) 15-F.Mendoza pass short right to 89-B.Bowers to LAC 22 for 6 yards (6-D.Perryman).",
+     "edge": 0.056,
+     "converted": true
+    },
+    {
+     "week": 14,
+     "team": "LV",
+     "opp": "LAC",
+     "coach": "Klint Kubiak",
+     "situation": "Q2 2:12, down 15, 4th & 3 at opp 15",
+     "coach_call": "go",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.249,
+      "fg": 0.166,
+      "punt": 0.193
+     },
+     "what_happened": "(2:12) (Shotgun) 15-F.Mendoza pass incomplete short middle to 87-M.Mayer [52-K.Mack].",
+     "edge": 0.056,
+     "converted": false
+    },
+    {
+     "week": 14,
+     "team": "TB",
+     "opp": "BAL",
+     "coach": "Todd Bowles",
+     "situation": "Q3 4:55, down 2, 4th & 3 at opp 43",
+     "coach_call": "go",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.438,
+      "fg": 0.393,
+      "punt": 0.373
+     },
+     "what_happened": "(4:55) (Shotgun) 6-B.Mayfield sacked at TB 49 for -8 yards (32-T.Simpson).",
+     "edge": 0.045,
+     "converted": false
+    },
+    {
+     "week": 14,
+     "team": "IND",
+     "opp": "PHI",
+     "coach": "Shane Steichen",
+     "situation": "Q1 5:34, tied, 4th & 1 at opp 28",
+     "coach_call": "go",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.535,
+      "fg": 0.493,
+      "punt": 0.457
+     },
+     "what_happened": "(5:34) (Shotgun) 5-A.Richardson up the middle to PHI 26 for 2 yards (97-M.Ojomo).",
+     "edge": 0.042,
+     "converted": true
+    }
+   ],
+   "quiz": [
+    {
+     "team": "NE",
+     "opp": "MIN",
+     "coach": "Mike Vrabel",
+     "situation": "Q4 5:52 \u00b7 NE down 4 \u00b7 4th & 10 at MIN 11",
+     "pinned": false,
+     "coach_call": "fg",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.277,
+      "fg": 0.224,
+      "punt": 0.152
+     },
+     "league_share": 0.08,
+     "score": [
+      6,
+      10
+     ],
+     "what_happened": "(5:52) 8-A.Borregales 29 yard field goal is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky."
+    },
+    {
+     "team": "MIN",
+     "opp": "NE",
+     "coach": "Kevin O'Connell",
+     "situation": "Q4 4:16 \u00b7 MIN up 1 \u00b7 4th & 2 at MIN 39",
+     "pinned": false,
+     "coach_call": "punt",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.701,
+      "fg": null,
+      "punt": 0.595
+     },
+     "league_share": 0.09,
+     "score": [
+      10,
+      9
+     ],
+     "what_happened": "(4:16) 19-B.Thorson punts 58 yards to NE 3, Center-42-A.DePaola, downed by MIN-13-T.Felton."
+    },
+    {
+     "team": "CIN",
+     "opp": "KC",
+     "coach": "Zac Taylor",
+     "situation": "Q4 10:48 \u00b7 tied \u00b7 4th & 16 at KC 30",
+     "pinned": false,
+     "coach_call": "fg",
+     "engine_call": "fg",
+     "wp": {
+      "go": 0.428,
+      "fg": 0.525,
+      "punt": 0.426
+     },
+     "league_share": 0.77,
+     "score": [
+      20,
+      20
+     ],
+     "what_happened": "(10:48) 2-E.McPherson 48 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow."
+    },
+    {
+     "team": "NYJ",
+     "opp": "DEN",
+     "coach": "Aaron Glenn",
+     "situation": "Q4 7:10 \u00b7 NYJ up 2 \u00b7 4th & 2 at NYJ 30",
+     "pinned": false,
+     "coach_call": "punt",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.595,
+      "fg": null,
+      "punt": 0.544
+     },
+     "league_share": 0.09,
+     "score": [
+      15,
+      13
+     ],
+     "what_happened": "(7:10) 14-A.McNamara punts 51 yards to DEN 19, Center-42-T.Hennessy, fair catch by 19-M.Mims."
+    },
+    {
+     "team": "GB",
+     "opp": "BUF",
+     "coach": "Matt LaFleur",
+     "situation": "Q4 5:36 \u00b7 GB up 3 \u00b7 4th & 2 at GB 22",
+     "pinned": false,
+     "coach_call": "punt",
+     "engine_call": "go",
+     "wp": {
+      "go": 0.638,
+      "fg": null,
+      "punt": 0.575
+     },
+     "league_share": 0.09,
+     "score": [
+      37,
+      34
+     ],
+     "what_happened": "(5:36) 19-D.Whelan punts 47 yards to BUF 31, Center-42-M.Orzech, downed by GB-59-T.Hopper."
+    }
+   ]
+  },
   {
    "week": 13,
    "decisions": 179,
@@ -4759,6 +5126,2236 @@
   }
  ],
  "games": [
+  {
+   "id": "2026_14_ATL_CLE",
+   "week": 14,
+   "away": {
+    "team": "ATL",
+    "coach": "Kevin Stefanski",
+    "score": 13,
+    "calls": 7,
+    "mistakes": 1,
+    "wp_lost": 0.015,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q1 13:33, tied, 4th & 9 at own 36",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.026,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(13:33) 16-J.Bailey punts 47 yards to CLE 17, Center-49-L.McCullough, fair catch by 1-K.Concepcion."
+     },
+     {
+      "when": "Q1 7:53, down 7, 4th & 6 at own 38",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.002,
+      "cost": 0.002,
+      "confident_mistake": false,
+      "sure": 0.25,
+      "what_happened": "(7:53) 16-J.Bailey punts 62 yards to end zone, Center-49-L.McCullough, Touchback."
+     },
+     {
+      "when": "Q3 6:37, down 18, 4th & 2 at opp 42",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.008,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(6:37) (Shotgun) 13-A.Dalton pass short right to 5-D.London to CLE 37 for 5 yards (26-M.Harden)."
+     },
+     {
+      "when": "Q3 4:29, down 18, 4th & 12 at opp 39",
+      "coach_call": "punt",
+      "engine_call": "fg",
+      "edge": 0.007,
+      "cost": 0.015,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(4:29) 16-J.Bailey punts 23 yards to CLE 16, Center-49-L.McCullough. 1-K.Concepcion to CLE 14 for -2 yards (22-Y.Abdullah; 89-C.Woerner)."
+     },
+     {
+      "when": "Q4 12:13, down 18, 4th & 15 at opp 15",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.006,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(12:13) 39-J.Moody 33 yard field goal is No Good, Wide Left, Center-49-L.McCullough, Holder-16-J.Bailey."
+     },
+     {
+      "when": "Q4 2:13, down 21, 4th & 5 at opp 16",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(2:13) (Shotgun) 13-A.Dalton pass short left to 5-D.London to CLE 1 for 15 yards (28-E.McNeil-Warren; 7-T.Campbell)."
+     },
+     {
+      "when": "Q4 0:54, down 14, 4th & 15 at opp 38",
+      "coach_call": "go",
+      "engine_call": "fg",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.6,
+      "what_happened": "(:54) (Shotgun) 13-A.Dalton pass incomplete deep middle (9-G.Delpit) [98-A.Huntington]."
+     }
+    ]
+   },
+   "home": {
+    "team": "CLE",
+    "coach": "Todd Monken",
+    "score": 27,
+    "calls": 4,
+    "mistakes": 0,
+    "wp_lost": 0.0,
+    "grade": "A+",
+    "list": [
+     {
+      "when": "Q2 13:38, up 7, 4th & 2 at opp 14",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.022,
+      "cost": 0.022,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(13:38) 25-A.Szmyt 32 yard field goal is GOOD, Center-50-R.Sunahara, Holder-13-C.Bojorquez."
+     },
+     {
+      "when": "Q3 11:01, up 11, 4th & 1 at opp 22",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.019,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(11:01) 2-S.Sanders up the middle to ATL 20 for 2 yards (23-D.Hellams)."
+     },
+     {
+      "when": "Q4 4:29, up 18, 4th & 3 at opp 32",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.7,
+      "what_happened": "(4:29) 25-A.Szmyt 50 yard field goal is GOOD, Center-50-R.Sunahara, Holder-13-C.Bojorquez."
+     },
+     {
+      "when": "Q4 0:29, up 14, 4th & 19 at own 29",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.2,
+      "what_happened": "(:29) 13-C.Bojorquez punts 51 yards to ATL 20, Center-50-R.Sunahara. 17-Z.Branch ran ob at ATL 38 for 18 yards (86-B.Whiteheart)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_BUF_GB",
+   "week": 14,
+   "away": {
+    "team": "BUF",
+    "coach": "Joe Brady",
+    "score": 40,
+    "calls": 2,
+    "mistakes": 0,
+    "wp_lost": 0.0,
+    "grade": "A+",
+    "list": [
+     {
+      "when": "Q1 4:12, up 4, 4th & 9 at own 17",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.041,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(4:12) 39-T.Doman punts 52 yards to GB 31, Center-69-R.Ferguson. 13-C.Owen to GB 48 for 17 yards (55-M.Hoecht; 28-S.Franklin)."
+     },
+     {
+      "when": "Q2 12:28, down 3, 4th & 8 at opp 49",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(12:28) 39-T.Doman punts 38 yards to GB 11, Center-69-R.Ferguson, fair catch by 13-C.Owen."
+     }
+    ]
+   },
+   "home": {
+    "team": "GB",
+    "coach": "Matt LaFleur",
+    "score": 37,
+    "calls": 3,
+    "mistakes": 2,
+    "wp_lost": 0.111,
+    "grade": "D",
+    "list": [
+     {
+      "when": "Q1 12:54, tied, 4th & 4 at opp 15",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.048,
+      "cost": 0.048,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(12:54) 28-T.Smack 33 yard field goal is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan."
+     },
+     {
+      "when": "Q3 3:20, up 10, 4th & 11 at opp 41",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.004,
+      "cost": 0.004,
+      "confident_mistake": false,
+      "sure": 0.6,
+      "what_happened": "(3:20) 28-T.Smack 59 yard field goal is No Good, Short, Center-42-M.Orzech, Holder-19-D.Whelan."
+     },
+     {
+      "when": "Q4 5:36, up 3, 4th & 2 at own 22",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.064,
+      "cost": 0.064,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(5:36) 19-D.Whelan punts 47 yards to BUF 31, Center-42-M.Orzech, downed by GB-59-T.Hopper."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_CHI_MIA",
+   "week": 14,
+   "away": {
+    "team": "CHI",
+    "coach": "Ben Johnson",
+    "score": 29,
+    "calls": 6,
+    "mistakes": 2,
+    "wp_lost": 0.009,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q1 12:11, tied, 4th & 4 at opp 23",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.006,
+      "cost": 0.006,
+      "confident_mistake": false,
+      "sure": 0.55,
+      "what_happened": "(12:11) 8-C.Santos 41 yard field goal is GOOD, Center-46-S.Daly, Holder-19-T.Taylor."
+     },
+     {
+      "when": "Q2 1:18, up 6, 4th & 2 at opp 24",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.4,
+      "what_happened": "(1:18) 8-C.Santos 43 yard field goal is GOOD, Center-46-S.Daly, Holder-19-T.Taylor."
+     },
+     {
+      "when": "Q3 4:26, up 6, 4th & 6 at opp 43",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.008,
+      "cost": 0.008,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(4:26) 19-T.Taylor punts 28 yards to MIA 15, Center-46-S.Daly, fair catch by 21-K.Coleman."
+     },
+     {
+      "when": "Q4 10:46, up 6, 4th & 19 at own 41",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.005,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(10:46) 19-T.Taylor punts 43 yards to MIA 16, Center-46-S.Daly, fair catch by 21-K.Coleman."
+     },
+     {
+      "when": "Q4 3:24, up 6, 4th & 4 at opp 22",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.001,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.6,
+      "what_happened": "(3:24) 8-C.Santos 40 yard field goal is GOOD, Center-46-S.Daly, Holder-19-T.Taylor."
+     },
+     {
+      "when": "Q4 2:12, up 9, 4th & 9 at opp 34",
+      "coach_call": "go",
+      "engine_call": "fg",
+      "edge": 0.001,
+      "cost": 0.001,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(2:12) (Shotgun) 18-C.Williams pass short right to 14-K.Raymond to MIA 27 for 7 yards (4-J.Marshall)."
+     }
+    ]
+   },
+   "home": {
+    "team": "MIA",
+    "coach": "Jeff Hafley",
+    "score": 23,
+    "calls": 10,
+    "mistakes": 2,
+    "wp_lost": 0.007,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q1 7:20, down 3, 4th & 7 at opp 8",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.004,
+      "cost": 0.004,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(7:20) 38-D.Carlson 26 yard field goal is GOOD, Center-46-T.Addington, Holder-31-J.Browning."
+     },
+     {
+      "when": "Q1 3:02, down 7, 4th & 19 at own 11",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.001,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(3:02) 31-J.Browning punts 50 yards to CHI 39, Center-46-T.Addington. 14-K.Raymond to CHI 46 for 7 yards (19-K.Louis)."
+     },
+     {
+      "when": "Q2 0:04, down 9, 4th & 2 at opp 33",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.005,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(:04) 38-D.Carlson 52 yard field goal is GOOD, Center-46-T.Addington, Holder-31-J.Browning."
+     },
+     {
+      "when": "Q3 8:54, down 13, 4th & 2 at opp 17",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.006,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(8:54) (Shotgun) 14-K.McCord pass deep left to 7-C.Douglas for 17 yards, TOUCHDOWN."
+     },
+     {
+      "when": "Q3 7:03, down 6, 4th & 26 at own 45",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.001,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(7:03) 31-J.Browning punts 47 yards to CHI 8, Center-46-T.Addington. 14-K.Raymond to CHI 12 for 4 yards (85-G.Dulcich; 30-K.Allen)."
+     },
+     {
+      "when": "Q3 2:13, down 6, 4th & 1 at own 40",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.013,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(2:13) 62-J.Kingston reported in as eligible. 30-K.Allen up the middle to MIA 43 for 3 yards (99-J.Simmons)."
+     },
+     {
+      "when": "Q4 14:15, down 6, 4th & 2 at opp 38",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.011,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(14:15) (Shotgun) 14-K.McCord pass incomplete short right to 1-J.Tolbert."
+     },
+     {
+      "when": "Q4 7:36, down 6, 4th & 9 at opp 49",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.006,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(7:36) (Shotgun) 14-K.McCord pass incomplete deep middle to 1-J.Tolbert."
+     },
+     {
+      "when": "Q4 2:30, down 9, 4th & 9 at own 36",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.003,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(2:30) (Shotgun) 14-K.McCord pass incomplete deep middle to 21-K.Coleman."
+     },
+     {
+      "when": "Q4 1:16, down 9, 4th & 1 at opp 8",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.003,
+      "cost": 0.003,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(1:16) 38-D.Carlson 26 yard field goal is GOOD, Center-46-T.Addington, Holder-31-J.Browning. ** Injury Update: MIA-89-W.Kacmarek has returned to the game."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_DEN_NYJ",
+   "week": 14,
+   "away": {
+    "team": "DEN",
+    "coach": "Sean Payton",
+    "score": 24,
+    "calls": 8,
+    "mistakes": 1,
+    "wp_lost": 0.038,
+    "grade": "B",
+    "list": [
+     {
+      "when": "Q1 11:42, tied, 4th & 1 at 50",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.03,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(11:42) 63-A.Palczewski reported in as eligible. 20-J.Coleman right tackle to DEN 49 for -1 yards (95-D.Jackson)."
+     },
+     {
+      "when": "Q2 13:20, up 1, 4th & 12 at own 27",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.059,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(13:20) 16-J.Crawshaw punts 40 yards to NYJ 33, Center-48-M.Fraboni. 18-I.Williams MUFFS catch, touched at NYJ 35, recovered by NYJ-37-Q.Stiggers at NYJ 33. 37-"
+     },
+     {
+      "when": "Q2 4:36, down 2, 4th & 3 at opp 18",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.038,
+      "cost": 0.038,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(4:36) 3-W.Lutz 36 yard field goal is GOOD, Center-48-M.Fraboni, Holder-16-J.Crawshaw."
+     },
+     {
+      "when": "Q2 2:27, up 1, 4th & 10 at own 27",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.051,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(2:27) 16-J.Crawshaw punts 52 yards to NYJ 21, Center-48-M.Fraboni, out of bounds."
+     },
+     {
+      "when": "Q3 7:58, down 2, 4th & 10 at own 42",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.016,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.5,
+      "what_happened": "(7:58) 16-J.Crawshaw punts 40 yards to NYJ 18, Center-48-M.Fraboni, out of bounds."
+     },
+     {
+      "when": "Q4 14:18, down 5, 4th & 6 at opp 20",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.036,
+      "cost": 0.036,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(14:18) 3-W.Lutz 38 yard field goal is GOOD, Center-48-M.Fraboni, Holder-16-J.Crawshaw."
+     },
+     {
+      "when": "Q4 9:27, down 2, 4th & 16 at own 35",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.045,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(9:27) 16-J.Crawshaw punts 54 yards to NYJ 11, Center-48-M.Fraboni. 18-I.Williams to NYJ 22 for 11 yards (92-D.Tillman; 55-J.Turner)."
+     },
+     {
+      "when": "Q4 5:37, down 2, 4th & 14 at own 15",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.012,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(5:37) 16-J.Crawshaw punts 65 yards to NYJ 20, Center-48-M.Fraboni. 18-I.Williams to NYJ 35 for 15 yards (47-K.Reid; 51-Q.Robinson)."
+     }
+    ]
+   },
+   "home": {
+    "team": "NYJ",
+    "coach": "Aaron Glenn",
+    "score": 22,
+    "calls": 12,
+    "mistakes": 3,
+    "wp_lost": 0.133,
+    "grade": "F",
+    "list": [
+     {
+      "when": "Q1 10:17, tied, 4th & 10 at opp 49",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.001,
+      "cost": 0.001,
+      "confident_mistake": false,
+      "sure": 0.35,
+      "what_happened": "(10:17) 14-A.McNamara punts 37 yards to DEN 12, Center-42-T.Hennessy, fair catch by 19-M.Mims."
+     },
+     {
+      "when": "Q1 5:28, tied, 4th & 10 at opp 28",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.55,
+      "what_happened": "(5:28) 19-J.Sanders 46 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara."
+     },
+     {
+      "when": "Q2 14:53, down 4, 4th & 4 at opp 18",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.029,
+      "cost": 0.029,
+      "confident_mistake": false,
+      "sure": 0.7,
+      "what_happened": "(14:53) 19-J.Sanders 36 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara."
+     },
+     {
+      "when": "Q2 8:35, down 1, 4th & 9 at opp 37",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.01,
+      "cost": 0.01,
+      "confident_mistake": false,
+      "sure": 0.65,
+      "what_happened": "(8:35) 19-J.Sanders 55 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara."
+     },
+     {
+      "when": "Q2 3:39, down 1, 4th & 5 at own 39",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.028,
+      "cost": 0.028,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(3:39) 14-A.McNamara punts 34 yards to DEN 27, Center-42-T.Hennessy, downed by NYJ-89-J.Ruckert."
+     },
+     {
+      "when": "Q2 0:28, down 1, 4th & 1 at opp 39",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.074,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(:28) 0-B.Allen right guard to DEN 37 for 2 yards (49-A.Singleton; 22-B.Jones)."
+     },
+     {
+      "when": "Q3 11:28, down 1, 4th & 12 at own 49",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.005,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.7,
+      "what_happened": "(11:28) 14-A.McNamara punts 42 yards to DEN 9, Center-42-T.Hennessy, fair catch by 19-M.Mims."
+     },
+     {
+      "when": "Q3 8:52, down 1, 4th & 2 at opp 16",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.042,
+      "cost": 0.042,
+      "confident_mistake": true,
+      "sure": 0.9,
+      "what_happened": "(8:52) 19-J.Sanders 34 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara."
+     },
+     {
+      "when": "Q3 2:51, up 2, 4th & 4 at opp 7",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.002,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.4,
+      "what_happened": "(2:51) 19-J.Sanders 25 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara."
+     },
+     {
+      "when": "Q4 12:37, up 2, 4th & 1 at own 32",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.04,
+      "cost": 0.04,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(12:37) 14-A.McNamara punts 40 yards to DEN 28, Center-42-T.Hennessy, fair catch by 19-M.Mims."
+     },
+     {
+      "when": "Q4 7:10, up 2, 4th & 2 at own 30",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.051,
+      "cost": 0.051,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(7:10) 14-A.McNamara punts 51 yards to DEN 19, Center-42-T.Hennessy, fair catch by 19-M.Mims."
+     },
+     {
+      "when": "Q4 4:01, up 2, 4th & 10 at own 35",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.068,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(4:01) 14-A.McNamara punts 51 yards to DEN 14, Center-42-T.Hennessy. 19-M.Mims to DEN 18 for 4 yards (48-J.Keller; 42-T.Hennessy)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_HOU_WAS",
+   "week": 14,
+   "away": {
+    "team": "HOU",
+    "coach": "DeMeco Ryans",
+    "score": 19,
+    "calls": 8,
+    "mistakes": 1,
+    "wp_lost": 0.027,
+    "grade": "B",
+    "list": [
+     {
+      "when": "Q2 14:20, up 4, 4th & 1 at opp 39",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.029,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(14:20) 7-C.Stroud pass short right to 19-X.Hutchinson pushed ob at WAS 37 for 2 yards (2-A.Robertson)."
+     },
+     {
+      "when": "Q2 12:55, up 4, 4th & 9 at opp 36",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.45,
+      "what_happened": "(12:55) 15-K.Fairbairn 55 yard field goal is GOOD, Center-40-A.Brinkman, Holder-38-K.Kroeger."
+     },
+     {
+      "when": "Q2 0:03, up 4, 4th & 18 at opp 19",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.055,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(:03) 15-K.Fairbairn 37 yard field goal is GOOD, Center-40-A.Brinkman, Holder-38-K.Kroeger."
+     },
+     {
+      "when": "Q3 9:31, tied, 4th & 8 at opp 45",
+      "coach_call": "go",
+      "engine_call": "punt",
+      "edge": 0.003,
+      "cost": 0.003,
+      "confident_mistake": false,
+      "sure": 0.5,
+      "what_happened": "(9:31) (Punt formation) 38-K.Kroeger pass short right to 11-T.Smith to WAS 35 for 10 yards (20-Q.Martin)."
+     },
+     {
+      "when": "Q3 3:46, tied, 4th & 3 at opp 3",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.027,
+      "cost": 0.027,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(3:46) 15-K.Fairbairn 21 yard field goal is GOOD, Center-40-A.Brinkman, Holder-38-K.Kroeger."
+     },
+     {
+      "when": "Q4 13:34, up 3, 4th & 3 at own 47",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.5,
+      "what_happened": "(13:34) 38-K.Kroeger punts 51 yards to WAS 2, Center-40-A.Brinkman, out of bounds."
+     },
+     {
+      "when": "Q4 9:41, up 3, 4th & 8 at opp 8",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.037,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(9:41) 15-K.Fairbairn 27 yard field goal is GOOD, Center-40-A.Brinkman, Holder-38-K.Kroeger. ** Injury Update: WAS-18-T.Owens has returned to the game."
+     },
+     {
+      "when": "Q4 1:53, tied, 4th & 8 at opp 43",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.016,
+      "cost": 0.016,
+      "confident_mistake": false,
+      "sure": 0.7,
+      "what_happened": "(1:53) 38-K.Kroeger punts 36 yards to WAS 7, Center-40-A.Brinkman, fair catch by 13-T.Burks."
+     }
+    ]
+   },
+   "home": {
+    "team": "WAS",
+    "coach": "Dan Quinn",
+    "score": 22,
+    "calls": 7,
+    "mistakes": 3,
+    "wp_lost": 0.098,
+    "grade": "D",
+    "list": [
+     {
+      "when": "Q1 7:10, down 7, 4th & 1 at own 49",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.037,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(7:10) 71-A.Wylie reported in as eligible. 22-J.Croskey-Merritt up the middle to HOU 49 for 2 yards (51-W.Anderson; 93-K.McDonald)."
+     },
+     {
+      "when": "Q1 1:12, down 7, 4th & 10 at opp 10",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.029,
+      "cost": 0.035,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(1:12) 19-D.Stevens 28 yard field goal is GOOD, Center-69-T.Ott, Holder-10-T.Way."
+     },
+     {
+      "when": "Q2 5:05, down 7, 4th & 6 at opp 6",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.045,
+      "cost": 0.045,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(5:05) 19-D.Stevens 24 yard field goal is GOOD, Center-69-T.Ott, Holder-10-T.Way."
+     },
+     {
+      "when": "Q3 1:46, down 3, 4th & 9 at own 27",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.026,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(1:46) 10-T.Way punts 46 yards to HOU 27, Center-69-T.Ott, fair catch by 88-N.Remigio."
+     },
+     {
+      "when": "Q4 12:01, down 3, 4th & 4 at own 8",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.017,
+      "cost": 0.017,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(12:01) 10-T.Way punts 44 yards to HOU 48, Center-69-T.Ott. 88-N.Remigio to WAS 37 for 15 yards (80-C.Yankoff). WAS-18-T.Owens was injured during the play."
+     },
+     {
+      "when": "Q4 7:31, down 6, 4th & 9 at own 38",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.007,
+      "cost": 0.007,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(7:31) 10-T.Way punts 52 yards to HOU 10, Center-69-T.Ott. 88-N.Remigio ran ob at HOU 21 for 11 yards (58-J.Magee)."
+     },
+     {
+      "when": "Q4 0:28, tied, 4th & 2 at own 28",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.013,
+      "cost": 0.013,
+      "confident_mistake": false,
+      "sure": 0.55,
+      "what_happened": "(:28) 10-T.Way punts 55 yards to HOU 17, Center-69-T.Ott. 88-N.Remigio to HOU 26 for 9 yards (35-P.Butler; 80-C.Yankoff)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_IND_PHI",
+   "week": 14,
+   "away": {
+    "team": "IND",
+    "coach": "Shane Steichen",
+    "score": 27,
+    "calls": 8,
+    "mistakes": 0,
+    "wp_lost": 0.0,
+    "grade": "A+",
+    "list": [
+     {
+      "when": "Q1 11:14, tied, 4th & 11 at own 30",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.022,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(11:14) 8-R.Sanchez punts 45 yards to PHI 25, Center-46-L.Rhodes. 85-B.Covey to PHI 22 for -3 yards (58-A.Ajiake; 38-J.Owens)."
+     },
+     {
+      "when": "Q1 5:34, tied, 4th & 1 at opp 28",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.042,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(5:34) (Shotgun) 5-A.Richardson up the middle to PHI 26 for 2 yards (97-M.Ojomo)."
+     },
+     {
+      "when": "Q1 2:08, tied, 4th & 18 at opp 18",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.042,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(2:08) 3-S.Shrader 36 yard field goal is GOOD, Center-46-L.Rhodes, Holder-8-R.Sanchez."
+     },
+     {
+      "when": "Q2 7:51, up 3, 4th & 7 at own 46",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.017,
+      "cost": 0.017,
+      "confident_mistake": false,
+      "sure": 0.65,
+      "what_happened": "(7:51) 8-R.Sanchez punts 41 yards to PHI 13, Center-46-L.Rhodes, fair catch by 85-B.Covey."
+     },
+     {
+      "when": "Q3 11:22, up 17, 4th & 3 at opp 31",
+      "coach_call": "go",
+      "engine_call": "fg",
+      "edge": 0.004,
+      "cost": 0.004,
+      "confident_mistake": false,
+      "sure": 0.2,
+      "what_happened": "(11:22) (Shotgun) 5-A.Richardson scrambles up the middle to PHI 17 for 14 yards (24-A.Mukuba; 33-C.DeJean)."
+     },
+     {
+      "when": "Q4 15:00, up 24, 4th & 4 at opp 39",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.002,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(15:00) (Shotgun) 5-A.Richardson pass short right to 16-A.Dulin to PHI 30 for 9 yards (22-M.McWilliams)."
+     },
+     {
+      "when": "Q4 9:20, up 24, 4th & 4 at opp 4",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(9:20) 3-S.Shrader 23 yard field goal is GOOD, Center-46-L.Rhodes, Holder-8-R.Sanchez."
+     },
+     {
+      "when": "Q4 2:58, up 27, 4th & 7 at opp 37",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.8,
+      "what_happened": "(2:58) 3-S.Shrader 55 yard field goal is No Good, Wide Left, Center-46-L.Rhodes, Holder-8-R.Sanchez."
+     }
+    ]
+   },
+   "home": {
+    "team": "PHI",
+    "coach": "Nick Sirianni",
+    "score": 0,
+    "calls": 8,
+    "mistakes": 0,
+    "wp_lost": 0.0,
+    "grade": "A+",
+    "list": [
+     {
+      "when": "Q1 13:36, tied, 4th & 2 at own 38",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.006,
+      "cost": 0.006,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(13:36) 10-B.Mann punts 62 yards to end zone, Center-41-R.Underwood, Touchback."
+     },
+     {
+      "when": "Q1 9:24, tied, 4th & 8 at own 24",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.012,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.65,
+      "what_happened": "(9:24) 10-B.Mann punts 49 yards to IND 27, Center-41-R.Underwood. 6-A.Gould to IND 42 for 15 yards (83-J.Mundt; 59-C.Campbell)."
+     },
+     {
+      "when": "Q2 15:00, down 3, 4th & 2 at opp 34",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.037,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(15:00) (Shotgun) 14-J.Milton pass incomplete short left to 6-D.Smith (90-G.Stewart)."
+     },
+     {
+      "when": "Q2 11:04, down 3, 4th & 6 at own 41",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.001,
+      "cost": 0.001,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(11:04) 10-B.Mann punts 38 yards to IND 21, Center-41-R.Underwood, fair catch by 6-A.Gould."
+     },
+     {
+      "when": "Q2 4:03, down 10, 4th & 5 at own 36",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.012,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.2,
+      "what_happened": "(4:03) 10-B.Mann punts 50 yards to IND 14, Center-41-R.Underwood. 6-A.Gould to PHI 40 for 46 yards (10-B.Mann)."
+     },
+     {
+      "when": "Q3 3:58, down 24, 4th & 8 at opp 28",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.007,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(3:58) (Shotgun) 14-J.Milton pass incomplete short left to 6-D.Smith [97-L.Latu]."
+     },
+     {
+      "when": "Q4 7:33, down 27, 4th & 22 at own 9",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.5,
+      "what_happened": "(7:33) 10-B.Mann punts 67 yards to IND 24, Center-41-R.Underwood. 6-A.Gould to IND 31 for 7 yards (38-C.Wisniewski)."
+     },
+     {
+      "when": "Q4 0:01, down 27, 4th & 3 at opp 3",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(:01) (No Huddle, Shotgun) 16-T.McKee sacked at IND 8 for -5 yards (52-G.Gumbs)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_KC_CIN",
+   "week": 14,
+   "away": {
+    "team": "KC",
+    "coach": "Andy Reid",
+    "score": 20,
+    "calls": 4,
+    "mistakes": 1,
+    "wp_lost": 0.034,
+    "grade": "B",
+    "list": [
+     {
+      "when": "Q1 6:23, down 3, 4th & 8 at opp 23",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.012,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.5,
+      "what_happened": "(6:23) 25-J.Tucker 41 yard field goal is GOOD, Center-41-J.Winchester, Holder-14-M.Araiza."
+     },
+     {
+      "when": "Q1 1:03, tied, 4th & 6 at own 27",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.023,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(1:03) 14-M.Araiza punts 48 yards to CIN 25, Center-41-J.Winchester, fair catch by 81-D.Meyers."
+     },
+     {
+      "when": "Q2 4:32, down 7, 4th & 12 at opp 45",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.026,
+      "cost": 0.034,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(4:32) 14-M.Araiza punts 35 yards to CIN 10, Center-41-J.Winchester, fair catch by 81-D.Meyers."
+     },
+     {
+      "when": "Q4 5:28, down 3, 4th & 1 at opp 17",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.02,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(5:28) (Shotgun) 15-P.Mahomes right tackle to CIN 14 for 3 yards (49-B.Carter)."
+     }
+    ]
+   },
+   "home": {
+    "team": "CIN",
+    "coach": "Zac Taylor",
+    "score": 30,
+    "calls": 4,
+    "mistakes": 1,
+    "wp_lost": 0.022,
+    "grade": "B",
+    "list": [
+     {
+      "when": "Q1 10:27, tied, 4th & 5 at opp 38",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.022,
+      "cost": 0.022,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(10:27) 2-E.McPherson 56 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow."
+     },
+     {
+      "when": "Q1 2:24, tied, 4th & 1 at opp 4",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.079,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(2:24) (Shotgun) 9-J.Burrow pass incomplete short middle to 5-T.Higgins (20-N.Williams)."
+     },
+     {
+      "when": "Q2 1:57, up 7, 4th & 3 at opp 28",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.012,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.6,
+      "what_happened": "(1:57) 2-E.McPherson 46 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow."
+     },
+     {
+      "when": "Q4 10:48, tied, 4th & 16 at opp 30",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.097,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(10:48) 2-E.McPherson 48 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_LAC_LV",
+   "week": 14,
+   "away": {
+    "team": "LAC",
+    "coach": "Jim Harbaugh",
+    "score": 41,
+    "calls": 2,
+    "mistakes": 1,
+    "wp_lost": 0.005,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q3 9:13, up 12, 4th & 12 at own 38",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.016,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(9:13) 16-J.Scott punts 44 yards to LV 18, Center-47-J.Harris, fair catch by 83-D.Thompkins."
+     },
+     {
+      "when": "Q4 6:53, up 15, 4th & 20 at opp 47",
+      "coach_call": "punt",
+      "engine_call": "fg",
+      "edge": 0.005,
+      "cost": 0.005,
+      "confident_mistake": true,
+      "sure": 0.9,
+      "what_happened": "(6:53) 16-J.Scott punts 42 yards to LV 5, Center-47-J.Harris, downed by LAC-84-K.Lambert-Smith."
+     }
+    ]
+   },
+   "home": {
+    "team": "LV",
+    "coach": "Klint Kubiak",
+    "score": 18,
+    "calls": 9,
+    "mistakes": 1,
+    "wp_lost": 0.0,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q1 3:34, down 7, 4th & 9 at opp 20",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.002,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.4,
+      "what_happened": "(3:34) 14-M.Gay 38 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole."
+     },
+     {
+      "when": "Q2 13:11, down 11, 4th & 9 at opp 18",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.008,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.8,
+      "what_happened": "(13:11) 14-M.Gay 37 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole."
+     },
+     {
+      "when": "Q2 4:21, down 15, 4th & 2 at opp 28",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.056,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(4:21) (Shotgun) 15-F.Mendoza pass short right to 89-B.Bowers to LAC 22 for 6 yards (6-D.Perryman)."
+     },
+     {
+      "when": "Q2 2:12, down 15, 4th & 3 at opp 15",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.056,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(2:12) (Shotgun) 15-F.Mendoza pass incomplete short middle to 87-M.Mayer [52-K.Mack]."
+     },
+     {
+      "when": "Q3 11:18, down 15, 4th & 10 at opp 16",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.015,
+      "cost": 0.015,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(11:18) 14-M.Gay 34 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole."
+     },
+     {
+      "when": "Q3 3:59, down 12, 4th & 5 at opp 36",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.021,
+      "cost": 0.021,
+      "confident_mistake": false,
+      "sure": 0.7,
+      "what_happened": "(3:59) 14-M.Gay 54 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole."
+     },
+     {
+      "when": "Q4 12:36, down 15, 4th & 14 at opp 31",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.004,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.3,
+      "what_happened": "(12:36) 14-M.Gay 49 yard field goal is No Good, Wide Right, Center-47-A.Ward, Holder-6-A.Cole."
+     },
+     {
+      "when": "Q4 5:42, down 15, 4th & 11 at own 4",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.007,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(5:42) (Shotgun) 15-F.Mendoza pass incomplete short right to 87-M.Mayer (53-D.Phillips)."
+     },
+     {
+      "when": "Q4 1:57, down 23, 4th & 22 at opp 48",
+      "coach_call": "go",
+      "engine_call": "punt",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(1:57) (Shotgun) 4-M.Washington up the middle to LAC 27 for 21 yards (22-G.Smith)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_LA_SF",
+   "week": 14,
+   "away": {
+    "team": "LA",
+    "coach": "Sean McVay",
+    "score": 12,
+    "calls": 7,
+    "mistakes": 1,
+    "wp_lost": 0.001,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q1 12:58, tied, 4th & 10 at own 30",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.036,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(12:58) 38-B.Baringer punts 52 yards to SF 18, Center-49-J.Cardona. 17-J.Watkins to SF 26 for 8 yards (44-G.Stuard; 58-J.Rhattigan)."
+     },
+     {
+      "when": "Q1 7:39, tied, 4th & 9 at opp 9",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.003,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.45,
+      "what_happened": "(7:39) 19-B.McManus 27 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer."
+     },
+     {
+      "when": "Q2 15:00, down 4, 4th & 9 at opp 11",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.024,
+      "cost": 0.024,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(15:00) 19-B.McManus 29 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer."
+     },
+     {
+      "when": "Q2 4:08, down 8, 4th & 9 at own 29",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.002,
+      "cost": 0.002,
+      "confident_mistake": false,
+      "sure": 0.5,
+      "what_happened": "(4:08) 38-B.Baringer punts 67 yards to SF 4, Center-49-J.Cardona. 17-J.Watkins to SF 13 for 9 yards (36-M.Pulley; 43-J.Stoll)."
+     },
+     {
+      "when": "Q3 9:53, down 18, 4th & 5 at own 45",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.002,
+      "cost": 0.002,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(9:53) 38-B.Baringer punts 45 yards to SF 10, Center-49-J.Cardona, fair catch by 17-J.Watkins."
+     },
+     {
+      "when": "Q3 4:19, down 18, 4th & 18 at opp 31",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.02,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(4:19) 19-B.McManus 49 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer."
+     },
+     {
+      "when": "Q4 2:25, down 18, 4th & 15 at opp 15",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.001,
+      "cost": 0.001,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(2:25) 19-B.McManus 33 yard field goal is GOOD, Center-49-J.Cardona, Holder-38-B.Baringer."
+     }
+    ]
+   },
+   "home": {
+    "team": "SF",
+    "coach": "Kyle Shanahan",
+    "score": 27,
+    "calls": 6,
+    "mistakes": 1,
+    "wp_lost": 0.0,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q1 11:24, tied, 4th & 5 at own 31",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.001,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.25,
+      "what_happened": "(11:24) 15-C.Waitman punts 49 yards to LA 20, Center-46-J.Weeks, out of bounds."
+     },
+     {
+      "when": "Q2 0:21, up 8, 4th & 9 at opp 32",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.01,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(:21) 18-E.Pineiro 51 yard field goal is GOOD, Center-46-J.Weeks, Holder-15-C.Waitman."
+     },
+     {
+      "when": "Q3 8:50, up 18, 4th & 4 at own 16",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.004,
+      "cost": 0.004,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(8:50) 15-C.Waitman punts 54 yards to LA 30, Center-46-J.Weeks. 14-X.Smith to LA 47 for 17 yards (9-B.Willis; 44-K.Juszczyk)."
+     },
+     {
+      "when": "Q4 10:12, up 15, 4th & 16 at opp 24",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.023,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(10:12) 18-E.Pineiro 42 yard field goal is GOOD, Center-46-J.Weeks, Holder-15-C.Waitman."
+     },
+     {
+      "when": "Q4 7:28, up 18, 4th & 6 at opp 26",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.001,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(7:28) 18-E.Pineiro 45 yard field goal is No Good, Wide Right, Center-46-J.Weeks, Holder-15-C.Waitman."
+     },
+     {
+      "when": "Q4 2:00, up 15, 4th & 10 at opp 46",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": true,
+      "sure": 0.9,
+      "what_happened": "(2:00) 15-C.Waitman punts 42 yards to LA 4, Center-46-J.Weeks, out of bounds."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_MIN_NE",
+   "week": 14,
+   "away": {
+    "team": "MIN",
+    "coach": "Kevin O'Connell",
+    "score": 10,
+    "calls": 7,
+    "mistakes": 1,
+    "wp_lost": 0.105,
+    "grade": "D",
+    "list": [
+     {
+      "when": "Q1 9:24, tied, 4th & 2 at opp 13",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.014,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(9:24) 8-K.Cousins pass incomplete short left to 33-A.Jones [93-L.Taylor]."
+     },
+     {
+      "when": "Q2 0:15, down 3, 4th & 5 at own 28",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.005,
+      "cost": 0.005,
+      "confident_mistake": false,
+      "sure": 0.05,
+      "what_happened": "(:15) 19-B.Thorson punts 50 yards to NE 22, Center-42-A.DePaola, fair catch by 25-M.Jones."
+     },
+     {
+      "when": "Q3 11:18, down 3, 4th & 11 at own 38",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.018,
+      "cost": 0.018,
+      "confident_mistake": false,
+      "sure": 0.6,
+      "what_happened": "(11:18) 19-B.Thorson punts 52 yards to NE 10, Center-42-A.DePaola. 25-M.Jones to NE 18 for 8 yards (5-Z.Vaughn)."
+     },
+     {
+      "when": "Q3 3:11, up 4, 4th & 10 at opp 43",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.002,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.4,
+      "what_happened": "(3:11) 19-B.Thorson punts 43 yards to end zone, Center-42-A.DePaola, Touchback."
+     },
+     {
+      "when": "Q4 11:09, up 1, 4th & 5 at opp 39",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.012,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(11:09) 16-W.Reichard 57 yard field goal is GOOD, Center-42-A.DePaola, Holder-19-B.Thorson."
+     },
+     {
+      "when": "Q4 4:16, up 1, 4th & 2 at own 39",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.105,
+      "cost": 0.105,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(4:16) 19-B.Thorson punts 58 yards to NE 3, Center-42-A.DePaola, downed by MIN-13-T.Felton."
+     },
+     {
+      "when": "Q4 1:30, up 1, 4th & 7 at own 32",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.055,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(1:30) 19-B.Thorson punts 48 yards to NE 20, Center-42-A.DePaola. 86-E.Chism to NE 23 for 3 yards (31-D.Dallas)."
+     }
+    ]
+   },
+   "home": {
+    "team": "NE",
+    "coach": "Mike Vrabel",
+    "score": 9,
+    "calls": 8,
+    "mistakes": 6,
+    "wp_lost": 0.16,
+    "grade": "F",
+    "list": [
+     {
+      "when": "Q1 4:25, tied, 4th & 3 at own 48",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.039,
+      "cost": 0.039,
+      "confident_mistake": true,
+      "sure": 0.9,
+      "what_happened": "(4:25) 19-M.Wishnowsky punts 45 yards to MIN 7, Center-47-J.Ashby, fair catch by 13-T.Felton."
+     },
+     {
+      "when": "Q2 2:46, tied, 4th & 6 at opp 29",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.023,
+      "cost": 0.023,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(2:46) 8-A.Borregales 47 yard field goal is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky."
+     },
+     {
+      "when": "Q3 9:13, up 3, 4th & 14 at own 19",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.035,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(9:13) 19-M.Wishnowsky punts 41 yards to MIN 40, Center-47-J.Ashby, fair catch by 13-T.Felton."
+     },
+     {
+      "when": "Q3 5:10, down 4, 4th & 9 at own 34",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.016,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(5:10) 19-M.Wishnowsky punts 30 yards to MIN 36, Center-47-J.Ashby, downed by NE-48-N.Obiazor."
+     },
+     {
+      "when": "Q3 1:45, down 4, 4th & 4 at own 26",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.012,
+      "cost": 0.012,
+      "confident_mistake": true,
+      "sure": 0.9,
+      "what_happened": "(1:45) 19-M.Wishnowsky punts 43 yards to MIN 31, Center-47-J.Ashby, downed by NE-49-E.Hunter."
+     },
+     {
+      "when": "Q4 15:00, down 4, 4th & 13 at opp 42",
+      "coach_call": "fg",
+      "engine_call": "punt",
+      "edge": 0.002,
+      "cost": 0.01,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(15:00) 8-A.Borregales 60 yard field goal is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky."
+     },
+     {
+      "when": "Q4 5:52, down 4, 4th & 10 at opp 11",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.054,
+      "cost": 0.054,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(5:52) 8-A.Borregales 29 yard field goal is GOOD, Center-47-J.Ashby, Holder-19-M.Wishnowsky."
+     },
+     {
+      "when": "Q4 1:56, down 1, 4th & 15 at own 15",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.021,
+      "cost": 0.021,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(1:56) 19-M.Wishnowsky punts 56 yards to MIN 29, Center-47-J.Ashby, fair catch by 13-T.Felton."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_NO_CAR",
+   "week": 14,
+   "away": {
+    "team": "NO",
+    "coach": "Kellen Moore",
+    "score": 35,
+    "calls": 4,
+    "mistakes": 1,
+    "wp_lost": 0.008,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q1 13:34, tied, 4th & 10 at own 33",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.014,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(13:34) 17-R.Wright punts 52 yards to CAR 15, Center-49-Z.Wood. 23-T.Etienne pushed ob at CAR 23 for 8 yards (20-P.Werner)."
+     },
+     {
+      "when": "Q2 8:40, down 7, 4th & 16 at own 15",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.024,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(8:40) 17-R.Wright punts 45 yards to CAR 40, Center-49-Z.Wood, fair catch by 23-T.Etienne."
+     },
+     {
+      "when": "Q3 10:10, down 14, 4th & 2 at own 28",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.008,
+      "cost": 0.008,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(10:10) 17-R.Wright punts 49 yards to CAR 23, Center-49-Z.Wood, downed by NO-36-L.Styles."
+     },
+     {
+      "when": "Q4 6:42, down 10, 4th & 2 at own 31",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.033,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(6:42) (Shotgun) 2-S.Rattler pass incomplete deep middle to 14-D.Vele."
+     }
+    ]
+   },
+   "home": {
+    "team": "CAR",
+    "coach": "Dave Canales",
+    "score": 52,
+    "calls": 5,
+    "mistakes": 0,
+    "wp_lost": 0.0,
+    "grade": "A+",
+    "list": [
+     {
+      "when": "Q2 10:19, up 7, 4th & 2 at own 32",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.004,
+      "cost": 0.004,
+      "confident_mistake": false,
+      "sure": 0.8,
+      "what_happened": "(10:19) 6-S.Martin punts 58 yards to NO 10, Center-44-J.Jansen. 38-J.Price to NO 21 for 11 yards (36-M.DeWalt)."
+     },
+     {
+      "when": "Q2 2:00, up 14, 4th & 8 at own 35",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.005,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(2:00) 6-S.Martin punts 35 yards to NO 30, Center-44-J.Jansen, out of bounds."
+     },
+     {
+      "when": "Q4 15:00, up 14, 4th & 26 at own 17",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.031,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(15:00) 6-S.Martin punts 49 yards to NO 34, Center-44-J.Jansen. 38-J.Price to NO 44 for 10 yards (46-J.Kuwatch; 81-F.Franks)."
+     },
+     {
+      "when": "Q4 8:13, up 7, 4th & 7 at opp 24",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.012,
+      "cost": 0.012,
+      "confident_mistake": false,
+      "sure": 0.55,
+      "what_happened": "(8:13) 10-R.Fitzgerald 42 yard field goal is GOOD, Center-44-J.Jansen, Holder-6-S.Martin."
+     },
+     {
+      "when": "Q4 4:15, up 10, 4th & 1 at opp 2",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.006,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(4:15) 73-S.Forsythe reported in as eligible. 30-C.Hubbard right tackle for 2 yards, TOUCHDOWN. The touchdown was assisted by replay."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_NYG_SEA",
+   "week": 14,
+   "away": {
+    "team": "NYG",
+    "coach": "John Harbaugh",
+    "score": 10,
+    "calls": 6,
+    "mistakes": 0,
+    "wp_lost": 0.0,
+    "grade": "A+",
+    "list": [
+     {
+      "when": "Q1 11:05, tied, 4th & 15 at own 47",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.005,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.6,
+      "what_happened": "(11:05) 15-J.Stout punt is BLOCKED by 85-I.Charles, Center-58-B.Mann, RECOVERED by SEA-85-I.Charles at NYG 32. 85-I.Charles pushed ob at NYG 29 for 3 yards (27-"
+     },
+     {
+      "when": "Q2 6:24, down 3, 4th & 12 at opp 29",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.008,
+      "cost": 0.008,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(6:24) 34-D.Zvada 47 yard field goal is No Good, Wide Left, Center-58-B.Mann, Holder-15-J.Stout."
+     },
+     {
+      "when": "Q3 8:19, down 14, 4th & 18 at own 18",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.001,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.6,
+      "what_happened": "(8:19) 15-J.Stout punts 50 yards to SEA 32, Center-58-B.Mann. 22-R.Shaheed ran ob at SEA 40 for 8 yards (27-T.Nubin)."
+     },
+     {
+      "when": "Q3 5:40, down 14, 4th & 20 at own 15",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.003,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(5:40) 15-J.Stout punts 41 yards to SEA 44, Center-58-B.Mann. 22-R.Shaheed to NYG 49 for 7 yards (86-T.Fidone)."
+     },
+     {
+      "when": "Q4 13:03, down 21, 4th & 3 at opp 40",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.001,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(13:03) (Shotgun) 18-J.McCarthy pass deep right intended for 9-I.Likely INTERCEPTED by 24-R.Thomas at SEA 11. 24-R.Thomas to SEA 11 for no gain (9-I.Likely)."
+     },
+     {
+      "when": "Q4 0:42, down 28, 4th & 1 at own 26",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.45,
+      "what_happened": "(:42) 26-D.Singletary left tackle to NYG 30 for 4 yards (98-R.Mills; 57-C.O'Toole)."
+     }
+    ]
+   },
+   "home": {
+    "team": "SEA",
+    "coach": "Mike Macdonald",
+    "score": 38,
+    "calls": 4,
+    "mistakes": 1,
+    "wp_lost": 0.032,
+    "grade": "B",
+    "list": [
+     {
+      "when": "Q2 12:58, tied, 4th & 11 at opp 12",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.002,
+      "cost": 0.002,
+      "confident_mistake": false,
+      "sure": 0.3,
+      "what_happened": "(12:58) 5-J.Myers 30 yard field goal is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson."
+     },
+     {
+      "when": "Q2 4:58, up 3, 4th & 2 at own 45",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.032,
+      "cost": 0.032,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(4:58) 4-M.Dickson punts 52 yards to NYG 3, Center-46-J.Bobenmoyer, downed by SEA-33-V.Jones."
+     },
+     {
+      "when": "Q3 6:41, up 14, 4th & 19 at own 31",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.01,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(6:41) 4-M.Dickson punts 44 yards to NYG 25, Center-46-J.Bobenmoyer, fair catch by 80-X.Gipson."
+     },
+     {
+      "when": "Q4 2:22, up 28, 4th & 11 at opp 21",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.7,
+      "what_happened": "(2:22) (Shotgun) 23-E.Wilson up the middle to NYG 16 for 5 yards (41-M.McFadden)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_PIT_JAX",
+   "week": 14,
+   "away": {
+    "team": "PIT",
+    "coach": "Mike McCarthy",
+    "score": 9,
+    "calls": 7,
+    "mistakes": 1,
+    "wp_lost": 0.001,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q1 11:57, tied, 4th & 6 at own 10",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.014,
+      "cost": 0.014,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(11:57) 19-C.Johnston punts 44 yards to JAX 46, Center-46-C.Kuntz. 81-A.Trammell to JAX 44 for -2 yards (40-D.Slaughter)."
+     },
+     {
+      "when": "Q1 7:08, tied, 4th & 8 at opp 14",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.017,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.7,
+      "what_happened": "(7:08) 9-C.Boswell 32 yard field goal is GOOD, Center-46-C.Kuntz, Holder-19-C.Johnston."
+     },
+     {
+      "when": "Q2 12:05, tied, 4th & 8 at opp 18",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.027,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(12:05) 9-C.Boswell 36 yard field goal is GOOD, Center-46-C.Kuntz, Holder-19-C.Johnston."
+     },
+     {
+      "when": "Q3 10:54, down 11, 4th & 5 at opp 36",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.4,
+      "what_happened": "(10:54) 9-C.Boswell 54 yard field goal is GOOD, Center-46-C.Kuntz, Holder-19-C.Johnston."
+     },
+     {
+      "when": "Q4 12:46, down 11, 4th & 3 at own 47",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.025,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.95,
+      "what_happened": "(12:46) (Shotgun) 2-M.Rudolph pass incomplete deep left to 4-D.Metcalf (1-M.Brown)."
+     },
+     {
+      "when": "Q4 5:26, down 18, 4th & 1 at opp 43",
+      "coach_call": "go",
+      "engine_call": "fg",
+      "edge": 0.001,
+      "cost": 0.001,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(5:26) (No Huddle) 2-M.Rudolph up the middle to JAX 43 for no gain (91-A.Armstead)."
+     },
+     {
+      "when": "Q4 3:04, down 18, 4th & 2 at opp 23",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.0,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.65,
+      "what_happened": "(3:04) (No Huddle, Shotgun) 2-M.Rudolph pass incomplete short left to 30-J.Warren (41-J.Hines-Allen) [99-R.Orhorhoro]."
+     }
+    ]
+   },
+   "home": {
+    "team": "JAX",
+    "coach": "Liam Coen",
+    "score": 27,
+    "calls": 4,
+    "mistakes": 2,
+    "wp_lost": 0.018,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q1 2:17, down 3, 4th & 8 at opp 10",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.006,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.55,
+      "what_happened": "(2:17) 39-C.Little 28 yard field goal is GOOD, Center-46-R.Matiscik, Holder-9-L.Cooke."
+     },
+     {
+      "when": "Q3 5:46, up 8, 4th & 1 at opp 24",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.001,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.7,
+      "what_happened": "(5:46) 16-T.Lawrence up the middle to PIT 22 for 2 yards (93-E.Otomewo)."
+     },
+     {
+      "when": "Q3 0:54, up 8, 4th & 4 at opp 4",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.012,
+      "cost": 0.012,
+      "confident_mistake": true,
+      "sure": 0.9,
+      "what_happened": "(:54) 39-C.Little 22 yard field goal is GOOD, Center-46-R.Matiscik, Holder-9-L.Cooke."
+     },
+     {
+      "when": "Q4 11:47, up 11, 4th & 6 at opp 42",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.007,
+      "cost": 0.007,
+      "confident_mistake": true,
+      "sure": 0.9,
+      "what_happened": "(11:47) 9-L.Cooke punts 38 yards to PIT 4, Center-46-R.Matiscik, fair catch by 84-M.Hurleman."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_TB_BAL",
+   "week": 14,
+   "away": {
+    "team": "TB",
+    "coach": "Todd Bowles",
+    "score": 33,
+    "calls": 9,
+    "mistakes": 1,
+    "wp_lost": 0.025,
+    "grade": "B",
+    "list": [
+     {
+      "when": "Q1 10:52, tied, 4th & 18 at own 22",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.053,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(10:52) 9-R.Dixon punts 38 yards to BAL 40, Center-86-E.Deckers, fair catch by 82-G.Larvadain."
+     },
+     {
+      "when": "Q1 7:45, down 6, 4th & 4 at own 41",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.025,
+      "cost": 0.025,
+      "confident_mistake": true,
+      "sure": 0.9,
+      "what_happened": "(7:45) 9-R.Dixon punts 59 yards to end zone, Center-86-E.Deckers, Touchback."
+     },
+     {
+      "when": "Q2 5:22, down 2, 4th & 12 at opp 47",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.004,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.65,
+      "what_happened": "(5:22) 9-R.Dixon punts 35 yards to BAL 12, Center-86-E.Deckers, fair catch by 82-G.Larvadain."
+     },
+     {
+      "when": "Q3 11:19, down 2, 4th & 11 at own 38",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.017,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(11:19) 9-R.Dixon punts 39 yards to BAL 23, Center-86-E.Deckers. 82-G.Larvadain MUFFS catch, recovered by BAL-38-K.Martin at BAL 31."
+     },
+     {
+      "when": "Q3 4:55, down 2, 4th & 3 at opp 43",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.045,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(4:55) (Shotgun) 6-B.Mayfield sacked at TB 49 for -8 yards (32-T.Simpson)."
+     },
+     {
+      "when": "Q4 11:47, down 2, 4th & 8 at own 33",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.011,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(11:47) 9-R.Dixon punts 44 yards to BAL 23, Center-86-E.Deckers, fair catch by 82-G.Larvadain."
+     },
+     {
+      "when": "Q4 7:50, down 9, 4th & 1 at opp 43",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.065,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(7:50) 6-B.Mayfield pass short right to 18-J.Williams pushed ob at BAL 14 for 29 yards (24-M.Starks)."
+     },
+     {
+      "when": "Q4 1:24, down 5, 4th & 3 at opp 49",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.141,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(1:24) (Shotgun) 6-B.Mayfield pass short middle to 11-J.McMillan to BAL 43 for 6 yards (21-J.Hawkins)."
+     },
+     {
+      "when": "Q4 0:07, down 5, 4th & 10 at opp 10",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.151,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(:07) (Shotgun) 6-B.Mayfield pass short left to 88-C.Otton for 10 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Up"
+     }
+    ]
+   },
+   "home": {
+    "team": "BAL",
+    "coach": "Jesse Minter",
+    "score": 32,
+    "calls": 4,
+    "mistakes": 0,
+    "wp_lost": 0.0,
+    "grade": "A+",
+    "list": [
+     {
+      "when": "Q1 13:21, tied, 4th & 15 at own 41",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.065,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(13:21) 30-R.Eckley punts 59 yards to end zone, Center-46-N.Moore, Touchback."
+     },
+     {
+      "when": "Q1 5:36, up 6, 4th & 1 at own 29",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.005,
+      "cost": 0.005,
+      "confident_mistake": false,
+      "sure": 0.8,
+      "what_happened": "(5:36) 30-R.Eckley punts 65 yards to TB 6, Center-46-N.Moore. 15-T.Johnson to TB 13 for 7 yards (26-R.Ali). FUMBLES (26-R.Ali), RECOVERED by BAL-27-T.Tampa at T"
+     },
+     {
+      "when": "Q1 4:03, up 6, 4th & 5 at opp 5",
+      "coach_call": "fg",
+      "engine_call": "go",
+      "edge": 0.033,
+      "cost": 0.033,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(4:03) 35-R.Patterson 23 yard field goal is GOOD, Center-46-N.Moore, Holder-30-R.Eckley."
+     },
+     {
+      "when": "Q3 9:39, up 2, 4th & 10 at opp 45",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.029,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(9:39) 30-R.Eckley punts 36 yards to TB 9, Center-46-N.Moore, fair catch by 15-T.Johnson."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026_14_TEN_DET",
+   "week": 14,
+   "away": {
+    "team": "TEN",
+    "coach": "Robert Saleh",
+    "score": 24,
+    "calls": 6,
+    "mistakes": 1,
+    "wp_lost": 0.001,
+    "grade": "A",
+    "list": [
+     {
+      "when": "Q1 6:00, tied, 4th & 22 at own 32",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.015,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 1.0,
+      "what_happened": "(6:00) 13-T.Morstead punts 43 yards to DET 25, Center-46-M.Cox, fair catch by 19-D.Lovett."
+     },
+     {
+      "when": "Q1 2:22, down 7, 4th & 16 at own 18",
+      "coach_call": "punt",
+      "engine_call": "punt",
+      "edge": 0.011,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.75,
+      "what_happened": "(2:22) 13-T.Morstead punts 41 yards to DET 41, Center-46-M.Cox. 19-D.Lovett to DET 46 for 5 yards (86-K.Granson)."
+     },
+     {
+      "when": "Q3 13:50, down 7, 4th & 3 at opp 45",
+      "coach_call": "go",
+      "engine_call": "punt",
+      "edge": 0.003,
+      "cost": 0.003,
+      "confident_mistake": false,
+      "sure": 0.4,
+      "what_happened": "(13:50) (No Huddle, Shotgun) 1-C.Ward pass incomplete short right to 84-G.Helm."
+     },
+     {
+      "when": "Q3 8:08, down 14, 4th & 10 at own 39",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.001,
+      "cost": 0.001,
+      "confident_mistake": false,
+      "sure": 0.65,
+      "what_happened": "(8:08) 13-T.Morstead punts 40 yards to DET 21, Center-46-M.Cox. 19-D.Lovett to DET 22 for 1 yard (21-M.Robinson)."
+     },
+     {
+      "when": "Q3 1:12, down 21, 4th & 18 at own 37",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.001,
+      "cost": 0.001,
+      "confident_mistake": true,
+      "sure": 0.9,
+      "what_happened": "(1:12) 13-T.Morstead punts 49 yards to DET 14, Center-46-M.Cox, downed by TEN-50-C.Barton."
+     },
+     {
+      "when": "Q4 10:58, down 21, 4th & 5 at opp 45",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.001,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.9,
+      "what_happened": "(10:58) (Shotgun) 1-C.Ward pass short middle to 14-C.Tate to DET 25 for 20 yards (31-K.Joseph; 55-D.Barnes)."
+     }
+    ]
+   },
+   "home": {
+    "team": "DET",
+    "coach": "Dan Campbell",
+    "score": 31,
+    "calls": 5,
+    "mistakes": 3,
+    "wp_lost": 0.026,
+    "grade": "B",
+    "list": [
+     {
+      "when": "Q1 12:20, tied, 4th & 4 at opp 48",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.022,
+      "cost": 0.022,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(12:20) 3-J.Fox punts 39 yards to TEN 9, Center-49-H.Hatten, downed by DET-5-C.Izien."
+     },
+     {
+      "when": "Q2 3:51, up 7, 4th & 3 at own 41",
+      "coach_call": "go",
+      "engine_call": "go",
+      "edge": 0.011,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.85,
+      "what_happened": "(3:51) (Punt formation) 3-J.Fox pass short left to 17-T.Martin pushed ob at TEN 49 for 10 yards (26-M.Harris)."
+     },
+     {
+      "when": "Q2 1:02, up 7, 4th & 11 at opp 40",
+      "coach_call": "fg",
+      "engine_call": "fg",
+      "edge": 0.002,
+      "cost": 0.0,
+      "confident_mistake": false,
+      "sure": 0.45,
+      "what_happened": "(1:02) 39-J.Bates 58 yard field goal is GOOD, Center-49-H.Hatten, Holder-3-J.Fox."
+     },
+     {
+      "when": "Q4 14:07, up 21, 4th & 7 at own 35",
+      "coach_call": "punt",
+      "engine_call": "go",
+      "edge": 0.001,
+      "cost": 0.001,
+      "confident_mistake": true,
+      "sure": 0.95,
+      "what_happened": "(14:07) 3-J.Fox punts 42 yards to TEN 23, Center-49-H.Hatten, fair catch by 8-K.Osborn."
+     },
+     {
+      "when": "Q4 3:57, up 14, 4th & 3 at opp 4",
+      "coach_call": "go",
+      "engine_call": "fg",
+      "edge": 0.003,
+      "cost": 0.003,
+      "confident_mistake": true,
+      "sure": 1.0,
+      "what_happened": "(3:57) (Shotgun) 16-J.Goff pass incomplete short left to 14-A.St. Brown (18-C.Flott)."
+     }
+    ]
+   }
+  },
   {
    "id": "2026_13_BUF_NE",
    "week": 13,
@@ -35762,59 +38359,59 @@
  "teams": [
   {
    "posteam": "BUF",
-   "games": 12,
+   "games": 13,
    "mistakes": 7,
-   "calls": 68,
-   "wins_lost_per_17": 0.282
+   "calls": 70,
+   "wins_lost_per_17": 0.26
   },
   {
    "posteam": "CAR",
-   "games": 12,
+   "games": 13,
    "mistakes": 10,
-   "calls": 85,
-   "wins_lost_per_17": 0.369
-  },
-  {
-   "posteam": "DET",
-   "games": 12,
-   "mistakes": 9,
-   "calls": 76,
-   "wins_lost_per_17": 0.375
+   "calls": 90,
+   "wins_lost_per_17": 0.341
   },
   {
    "posteam": "PHI",
-   "games": 12,
+   "games": 13,
    "mistakes": 10,
-   "calls": 85,
-   "wins_lost_per_17": 0.397
+   "calls": 93,
+   "wins_lost_per_17": 0.367
   },
   {
-   "posteam": "JAX",
-   "games": 12,
-   "mistakes": 10,
-   "calls": 75,
-   "wins_lost_per_17": 0.412
+   "posteam": "DET",
+   "games": 13,
+   "mistakes": 12,
+   "calls": 81,
+   "wins_lost_per_17": 0.381
   },
   {
    "posteam": "SF",
-   "games": 12,
-   "mistakes": 9,
-   "calls": 58,
-   "wins_lost_per_17": 0.428
+   "games": 13,
+   "mistakes": 10,
+   "calls": 64,
+   "wins_lost_per_17": 0.395
+  },
+  {
+   "posteam": "JAX",
+   "games": 13,
+   "mistakes": 12,
+   "calls": 79,
+   "wins_lost_per_17": 0.404
   },
   {
    "posteam": "MIA",
-   "games": 12,
-   "mistakes": 15,
-   "calls": 82,
-   "wins_lost_per_17": 0.454
+   "games": 13,
+   "mistakes": 17,
+   "calls": 92,
+   "wins_lost_per_17": 0.428
   },
   {
    "posteam": "CHI",
-   "games": 12,
-   "mistakes": 16,
-   "calls": 83,
-   "wins_lost_per_17": 0.467
+   "games": 13,
+   "mistakes": 18,
+   "calls": 89,
+   "wins_lost_per_17": 0.443
   },
   {
    "posteam": "DAL",
@@ -35825,73 +38422,80 @@
   },
   {
    "posteam": "TB",
-   "games": 12,
-   "mistakes": 14,
-   "calls": 83,
-   "wins_lost_per_17": 0.485
+   "games": 13,
+   "mistakes": 15,
+   "calls": 92,
+   "wins_lost_per_17": 0.481
   },
   {
    "posteam": "ATL",
-   "games": 12,
-   "mistakes": 16,
-   "calls": 85,
-   "wins_lost_per_17": 0.5
+   "games": 13,
+   "mistakes": 17,
+   "calls": 92,
+   "wins_lost_per_17": 0.481
   },
   {
    "posteam": "TEN",
-   "games": 12,
-   "mistakes": 21,
-   "calls": 85,
-   "wins_lost_per_17": 0.561
-  },
-  {
-   "posteam": "GB",
-   "games": 12,
-   "mistakes": 13,
-   "calls": 84,
-   "wins_lost_per_17": 0.581
-  },
-  {
-   "posteam": "NE",
-   "games": 12,
-   "mistakes": 15,
-   "calls": 75,
-   "wins_lost_per_17": 0.595
-  },
-  {
-   "posteam": "MIN",
-   "games": 12,
-   "mistakes": 12,
-   "calls": 85,
-   "wins_lost_per_17": 0.603
+   "games": 13,
+   "mistakes": 22,
+   "calls": 91,
+   "wins_lost_per_17": 0.519
   },
   {
    "posteam": "SEA",
-   "games": 12,
-   "mistakes": 15,
-   "calls": 77,
-   "wins_lost_per_17": 0.617
+   "games": 13,
+   "mistakes": 16,
+   "calls": 81,
+   "wins_lost_per_17": 0.612
   },
   {
    "posteam": "PIT",
-   "games": 12,
-   "mistakes": 15,
-   "calls": 83,
-   "wins_lost_per_17": 0.669
+   "games": 13,
+   "mistakes": 16,
+   "calls": 90,
+   "wins_lost_per_17": 0.619
   },
   {
    "posteam": "NYG",
-   "games": 12,
+   "games": 13,
    "mistakes": 12,
-   "calls": 87,
-   "wins_lost_per_17": 0.694
+   "calls": 93,
+   "wins_lost_per_17": 0.641
   },
   {
    "posteam": "LV",
-   "games": 12,
-   "mistakes": 20,
-   "calls": 84,
-   "wins_lost_per_17": 0.732
+   "games": 13,
+   "mistakes": 21,
+   "calls": 93,
+   "wins_lost_per_17": 0.675
+  },
+  {
+   "posteam": "GB",
+   "games": 13,
+   "mistakes": 15,
+   "calls": 87,
+   "wins_lost_per_17": 0.682
+  },
+  {
+   "posteam": "MIN",
+   "games": 13,
+   "mistakes": 13,
+   "calls": 92,
+   "wins_lost_per_17": 0.694
+  },
+  {
+   "posteam": "LA",
+   "games": 13,
+   "mistakes": 14,
+   "calls": 79,
+   "wins_lost_per_17": 0.74
+  },
+  {
+   "posteam": "CLE",
+   "games": 13,
+   "mistakes": 22,
+   "calls": 98,
+   "wins_lost_per_17": 0.743
   },
   {
    "posteam": "ARI",
@@ -35901,88 +38505,81 @@
    "wins_lost_per_17": 0.755
   },
   {
-   "posteam": "LA",
-   "games": 12,
-   "mistakes": 13,
-   "calls": 72,
-   "wins_lost_per_17": 0.801
-  },
-  {
-   "posteam": "CLE",
-   "games": 12,
-   "mistakes": 22,
-   "calls": 94,
-   "wins_lost_per_17": 0.805
-  },
-  {
-   "posteam": "NYJ",
-   "games": 12,
-   "mistakes": 23,
+   "posteam": "NE",
+   "games": 13,
+   "mistakes": 21,
    "calls": 83,
-   "wins_lost_per_17": 0.811
+   "wins_lost_per_17": 0.758
   },
   {
    "posteam": "KC",
-   "games": 12,
-   "mistakes": 18,
-   "calls": 78,
-   "wins_lost_per_17": 0.83
-  },
-  {
-   "posteam": "HOU",
-   "games": 12,
-   "mistakes": 17,
-   "calls": 78,
-   "wins_lost_per_17": 0.841
+   "games": 13,
+   "mistakes": 19,
+   "calls": 82,
+   "wins_lost_per_17": 0.81
   },
   {
    "posteam": "NO",
-   "games": 12,
-   "mistakes": 19,
-   "calls": 85,
-   "wins_lost_per_17": 0.867
+   "games": 13,
+   "mistakes": 20,
+   "calls": 89,
+   "wins_lost_per_17": 0.811
   },
   {
-   "posteam": "CIN",
-   "games": 12,
-   "mistakes": 20,
-   "calls": 67,
-   "wins_lost_per_17": 0.954
+   "posteam": "HOU",
+   "games": 13,
+   "mistakes": 18,
+   "calls": 86,
+   "wins_lost_per_17": 0.812
   },
   {
    "posteam": "BAL",
-   "games": 12,
+   "games": 13,
    "mistakes": 20,
-   "calls": 81,
-   "wins_lost_per_17": 0.973
+   "calls": 85,
+   "wins_lost_per_17": 0.898
   },
   {
    "posteam": "LAC",
-   "games": 12,
+   "games": 13,
+   "mistakes": 22,
+   "calls": 91,
+   "wins_lost_per_17": 0.904
+  },
+  {
+   "posteam": "CIN",
+   "games": 13,
    "mistakes": 21,
-   "calls": 89,
-   "wins_lost_per_17": 0.973
+   "calls": 71,
+   "wins_lost_per_17": 0.91
   },
   {
    "posteam": "IND",
-   "games": 12,
+   "games": 13,
    "mistakes": 21,
-   "calls": 89,
-   "wins_lost_per_17": 0.992
+   "calls": 97,
+   "wins_lost_per_17": 0.915
+  },
+  {
+   "posteam": "NYJ",
+   "games": 13,
+   "mistakes": 26,
+   "calls": 95,
+   "wins_lost_per_17": 0.922
   },
   {
    "posteam": "WAS",
-   "games": 12,
-   "mistakes": 21,
-   "calls": 90,
-   "wins_lost_per_17": 1.076
+   "games": 13,
+   "mistakes": 24,
+   "calls": 97,
+   "wins_lost_per_17": 1.121
   },
   {
    "posteam": "DEN",
-   "games": 12,
-   "mistakes": 23,
-   "calls": 81,
-   "wins_lost_per_17": 1.252
+   "games": 13,
+   "mistakes": 24,
+   "calls": 89,
+   "wins_lost_per_17": 1.204
   }
  ]
 }
